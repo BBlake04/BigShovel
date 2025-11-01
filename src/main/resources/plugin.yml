@@ -1,0 +1,8 @@
+name: BigShovel
+version: '1.0-SNAPSHOT'
+main: Brandons.Tests.bigShovel.BigShovel
+api-version: '1.21'
+commands:
+  shovel:
+    description: Get a big shovel to dig with
+    usage: /<command>
